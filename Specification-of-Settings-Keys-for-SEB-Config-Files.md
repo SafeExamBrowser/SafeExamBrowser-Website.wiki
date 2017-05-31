@@ -1,10 +1,10 @@
-**URLFilterRules **Array of dictionaries each containing a set of URL filter rules. URL filtering is enabled/disabled with the keys _URLFilterEnable_ and _URLFilterEnableContentFilter_. 
+**URLFilterRules** Array of dictionaries each containing a set of URL filter rules. URL filtering is enabled/disabled with the keys _URLFilterEnable_ and _URLFilterEnableContentFilter_. 
 
   
 
 Keys in the _URLFilterRules_ array dictionaries:
 
-- **action **Integer with a value representing one of the _URLFilterRuleActions_. The URL filter processes first the expressions of block actions and then one by one. If the URL doesn’t match one expression, then the next expression is processed. The actions described below are used to decide what to do if the URL matches the expression.  
+- **action** Integer with a value representing one of the _URLFilterRuleActions_. The URL filter processes first the expressions of block actions and then one by one. If the URL doesn’t match one expression, then the next expression is processed. The actions described below are used to decide what to do if the URL matches the expression.  
   
 
 Possible actions:
